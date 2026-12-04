@@ -1,0 +1,27 @@
+Error: ReportTest#test_error:
+ArgumentError: boom
+
+Failure: ReportTest#test_failure:
+Expected: [1, 2]
+  Actual: [1, 3]
+
+Failure: TeardownErrorTest#test_fails_then_teardown_errors:
+first
+
+Error: TeardownErrorTest#test_fails_then_teardown_errors:
+RuntimeError: teardown broke
+
+Error: TeardownErrorTest#test_passes_then_teardown_errors:
+RuntimeError: teardown broke
+
+Error: UnexpectedInAssertionTest#test_assert_output_wraps_errors:
+TypeError: inside
+
+7 runs, 4 assertions, 1 failures, 4 errors, 1 skips, 0 excluded
+passed: false
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+passed: true
+2 runs, 1 assertions, 0 failures, 0 errors, 1 skips, 0 excluded
+passed: true
+2 runs, 1 assertions, 0 failures, 0 errors, 1 skips, 0 excluded
+passed: true

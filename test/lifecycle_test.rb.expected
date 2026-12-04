@@ -1,0 +1,75 @@
+2 runs, 0 assertions, 0 failures, 0 errors, 1 skips, 0 excluded
+plugin before_setup
+before_setup
+setup
+after_setup
+test_a test_a
+before_teardown
+teardown
+after_teardown
+plugin after_teardown
+plugin before_setup
+before_setup
+setup
+after_setup
+test_b skipped? false
+before_teardown
+teardown
+after_teardown
+plugin after_teardown
+passed: true
+
+Error: SetupFailureTest#test_never_runs:
+RuntimeError: setup broke
+
+1 runs, 0 assertions, 0 failures, 1 errors, 0 skips, 0 excluded
+teardown still runs
+passed: false
+
+1 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+ConcreteTest#test_inherited
+passed: true
+
+5 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+order b
+order d
+order e
+order a
+order c
+passed: true
+
+5 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+order b
+order d
+order e
+order a
+order c
+passed: true
+
+5 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+order a
+order c
+order d
+order e
+order b
+passed: true
+
+5 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+order a
+order b
+order c
+order d
+order e
+passed: true
+
+1 runs, 0 assertions, 0 failures, 0 errors, 0 skips, 0 excluded
+public
+passed: true
+
+["AbstractTest", "AlphaTest", "ConcreteTest", "HookTest", "Minitest::Test", "OrderTest", "PrivateTest", "SetupFailureTest"]
+:random
+:sorted
+false
+true
+false
+[2, 3, 9, 10, 6, 7, 8, 5, 4, 1]

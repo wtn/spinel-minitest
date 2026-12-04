@@ -1,0 +1,7 @@
+{"ExcludeTest#test_excluded" => "Spinel cannot pass it", "ExcludeTest#test_renamed" => "gone upstream"}
+Error: excluded test ExcludeTest#test_renamed not found
+
+1 runs, 1 assertions, 0 failures, 1 errors, 0 skips, 1 excluded
+passed: false
+1 runs, 1 assertions, 0 failures, 0 errors, 0 skips, 1 excluded
+passed: true
